@@ -1,0 +1,222 @@
+[
+  {
+    "question": "What are the first-line treatment options for non-small cell lung cancer?",
+    "relevant_pmids": [
+      "42096187",
+      "42060297",
+      "42041734",
+      "42043888",
+      "42051253"
+    ],
+    "notes": "After ingestion, paste the PMIDs of relevant abstracts here."
+  },
+  {
+    "question": "How does immunotherapy compare to chemotherapy in NSCLC outcomes?",
+    "relevant_pmids": [
+      "42065071",
+      "42141789",
+      "42124414",
+      "42121109",
+      "42139225"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "What biomarkers are used to predict response to targeted therapy in lung cancer?",
+    "relevant_pmids": [
+      "42109522",
+      "42167849",
+      "42149140",
+      "42142102",
+      "42090630"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "What is the role of EGFR mutations in non-small cell lung cancer treatment?",
+    "relevant_pmids": [
+      "42174600",
+      "42170243",
+      "42039162",
+      "42172690",
+      "42106797"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "How does PD-L1 expression affect immunotherapy outcomes in NSCLC?",
+    "relevant_pmids": [
+      "42136330",
+      "42084869",
+      "42170258",
+      "42065218",
+      "42138084"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "What are the side effects of checkpoint inhibitors in lung cancer treatment?",
+    "relevant_pmids": [
+      "42092980",
+      "42065170",
+      "42137438",
+      "42138084",
+      "42130626"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "What is the survival benefit of osimertinib in EGFR-mutated NSCLC?",
+    "relevant_pmids": [
+      "42155306",
+      "42061572",
+      "42170286",
+      "42109522",
+      "42170792"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "How is ALK rearrangement detected and treated in lung cancer?",
+    "relevant_pmids": [
+      "42143874",
+      "42170268",
+      "42174600",
+      "42106136",
+      "42137140"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "What is the role of stereotactic body radiation therapy in early-stage NSCLC?",
+    "relevant_pmids": [
+      "42116164",
+      "42112424",
+      "42065218",
+      "42159909",
+      "42157246"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "How does combination therapy affect response rates in advanced NSCLC?",
+    "relevant_pmids": [
+      "42084869",
+      "42124414",
+      "42164225",
+      "42065071",
+      "42150483"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "What clinical trials have evaluated nivolumab in lung cancer?",
+    "relevant_pmids": [
+      "42071088",
+      "42151668",
+      "42129521",
+      "42074618",
+      "42103792"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "What is the prognostic significance of tumor mutational burden in NSCLC?",
+    "relevant_pmids": [
+      "42065218",
+      "42074236",
+      "42090048",
+      "42170286",
+      "42136331"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "How does liquid biopsy compare to tissue biopsy for EGFR mutation detection?",
+    "relevant_pmids": [
+      "42170273",
+      "42149869",
+      "42165849",
+      "42095156",
+      "42177725"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "What are the mechanisms of resistance to EGFR-targeted therapy?",
+    "relevant_pmids": [
+      "42100320",
+      "42055889",
+      "42145014",
+      "42170254",
+      "42102697"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "How is pembrolizumab used as a first-line treatment in NSCLC?",
+    "relevant_pmids": [
+      "42046364",
+      "42097413",
+      "42041734",
+      "42158804",
+      "42112399"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "What is the role of antiangiogenic therapy in lung cancer treatment?",
+    "relevant_pmids": [
+      "42093990",
+      "42079861",
+      "42159909",
+      "42100892",
+      "42099745"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "How does smoking status affect treatment response in lung cancer?",
+    "relevant_pmids": [
+      "42110019",
+      "42055521",
+      "42109065",
+      "42131887",
+      "42163009"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "What is the impact of brain metastases on treatment decisions in NSCLC?",
+    "relevant_pmids": [
+      "42147939",
+      "42141140",
+      "42109065",
+      "42155337",
+      "42151089"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "How are ROS1 fusions detected and treated in non-small cell lung cancer?",
+    "relevant_pmids": [
+      "42170258",
+      "42055521",
+      "42055889",
+      "42143874",
+      "42049990"
+    ],
+    "notes": ""
+  },
+  {
+    "question": "What is the clinical significance of KRAS G12C mutation in lung cancer?",
+    "relevant_pmids": [
+      "42055521",
+      "42122163",
+      "42114275",
+      "42077146",
+      "42124568"
+    ],
+    "notes": ""
+  }
+]

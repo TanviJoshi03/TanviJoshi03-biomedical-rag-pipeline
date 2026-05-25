@@ -1,0 +1,153 @@
+{
+  "summary": {
+    "n_queries": 20,
+    "retrieval_strategy": "dense",
+    "chunking_strategy": "fixed",
+    "mean_precision_at_k": 0.33999999999999997,
+    "MRR": 0.5083333333333333,
+    "mean_faithfulness": 0.22036693521230183,
+    "retrieval_only": false
+  },
+  "per_query": [
+    {
+      "question": "What are the first-line treatment options for non-small cell lung cancer?",
+      "precision_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "faithfulness": 0.1719457013574661,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses current clinical evidence, practice, and emerging perspectives in radiotherapy for non-small cell lung cancer (NSCLC), but does not mention specific first-line treatment options."
+    },
+    {
+      "question": "How does immunotherapy compare to chemotherapy in NSCLC outcomes?",
+      "precision_at_k": 0.2,
+      "reciprocal_rank": 0.25,
+      "faithfulness": 0.31413612565445026,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses the effectiveness of immunotherapy compared to chemotherapy in advanced non-small-cell lung cancer (NSCLC) and mentions that molecular testing rates increased significantly over a study, but it does not provide specific data or outcomes on how immunotherapy compares to chemotherapy in terms of clinical outcomes."
+    },
+    {
+      "question": "What biomarkers are used to predict response to targeted therapy in lung cancer?",
+      "precision_at_k": 0.2,
+      "reciprocal_rank": 0.25,
+      "faithfulness": 0.31249999999999994,
+      "answer": "Based on the provided context, molecular profiling is crucial to identify actionable biomarkers that can predict response to targeted therapies in lung cancer. Specifically, multi-omics profiling has been shown to reveal tumor microenvironment characteristics linked to immunotherapy response and prognosis in non-small cell lung cancer (NSCLC)."
+    },
+    {
+      "question": "What is the role of EGFR mutations in non-small cell lung cancer treatment?",
+      "precision_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "faithfulness": 0.19213973799126638,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses the impact and therapeutic advances related to EGFR mutations in non-small cell lung cancer, but does not specifically address their role in treatment. To provide an accurate answer, more context or a specific aspect of EGFR mutations in non-small cell lung cancer would be needed."
+    },
+    {
+      "question": "How does PD-L1 expression affect immunotherapy outcomes in NSCLC?",
+      "precision_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "faithfulness": 0.16184971098265893,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses the limitations of PD-L1 testing and its impact on treatment effects, but it does not provide specific details about how PD-L1 expression affects immunotherapy outcomes in NSCLC patients."
+    },
+    {
+      "question": "What are the side effects of checkpoint inhibitors in lung cancer treatment?",
+      "precision_at_k": 0.2,
+      "reciprocal_rank": 0.5,
+      "faithfulness": 0.14354066985645933,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses the efficacy and safety of PD-1 checkpoint inhibitors in advanced non-small cell lung cancer, but does not mention specific side effects associated with these treatments. Additional context or studies would be necessary to provide a comprehensive answer."
+    },
+    {
+      "question": "What is the survival benefit of osimertinib in EGFR-mutated NSCLC?",
+      "precision_at_k": 0.6,
+      "reciprocal_rank": 0.3333333333333333,
+      "faithfulness": 0.23170731707317074,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses the prognostic significance of TROP2 expression in patients with EGFR-mutated NSCLC treated with first-line osimertinib, but does not mention the survival benefit of osimertinib itself."
+    },
+    {
+      "question": "How is ALK rearrangement detected and treated in lung cancer?",
+      "precision_at_k": 0.4,
+      "reciprocal_rank": 1.0,
+      "faithfulness": 0.14782608695652175,
+      "answer": "I don't have enough information to answer this question. The provided context only mentions the detection and treatment of ALK rearrangements in non-small cell lung cancer, but does not provide a comprehensive overview of how ALK rearrangement is detected and treated in general. Additional context or clarification would be necessary to provide an accurate answer."
+    },
+    {
+      "question": "What is the role of stereotactic body radiation therapy in early-stage NSCLC?",
+      "precision_at_k": 0.8,
+      "reciprocal_rank": 1.0,
+      "faithfulness": 0.28571428571428575,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses the safety and efficacy of Stereotactic Body Radiotherapy (SBRT) for centrally located early-stage Non-Small Cell Lung Cancer (NSCLC), but does not provide specific details on its role in early-stage NSCLC beyond that."
+    },
+    {
+      "question": "How does combination therapy affect response rates in advanced NSCLC?",
+      "precision_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "faithfulness": 0.2857142857142857,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses the effects of different therapies on early-stage Non-Small Cell Lung Cancer (NSCLC) and treatment patterns, but does not mention combination therapy or its potential impact on response rates in advanced NSCLC. More information would be necessary to provide a comprehensive answer."
+    },
+    {
+      "question": "What clinical trials have evaluated nivolumab in lung cancer?",
+      "precision_at_k": 0.8,
+      "reciprocal_rank": 1.0,
+      "faithfulness": 0.19811320754716982,
+      "answer": "Based on the provided context, I don't have enough information to answer this question. The text mentions specific studies and trials related to nivolumab treatment for NSCLC (non-small cell lung cancer), but it does not provide a comprehensive list of all clinical trials that have evaluated nivolumab in lung cancer."
+    },
+    {
+      "question": "What is the prognostic significance of tumor mutational burden in NSCLC?",
+      "precision_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "faithfulness": 0.22099447513812157,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses the impact of high-risk tumor features, treatment patterns, and survival outcomes in patients with early-stage non-small cell lung cancer (NSCLC), but does not mention tumor mutational burden specifically."
+    },
+    {
+      "question": "How does liquid biopsy compare to tissue biopsy for EGFR mutation detection?",
+      "precision_at_k": 0.8,
+      "reciprocal_rank": 1.0,
+      "faithfulness": 0.17647058823529413,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses liquid biopsy and its applications in molecular diagnostics, particularly for EGFR mutation detection, but does not mention tissue biopsy or a comparison between the two methods. Additional context or a specific study would be necessary to provide an accurate answer."
+    },
+    {
+      "question": "What are the mechanisms of resistance to EGFR-targeted therapy?",
+      "precision_at_k": 0.6,
+      "reciprocal_rank": 1.0,
+      "faithfulness": 0.22929936305732482,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses the molecular mechanisms underlying resistance to EGFR-TKIs, but does not provide a comprehensive overview of all potential mechanisms of resistance to EGFR-targeted therapy. Additional context or studies would be necessary to determine the full range of mechanisms involved."
+    },
+    {
+      "question": "How is pembrolizumab used as a first-line treatment in NSCLC?",
+      "precision_at_k": 0.6,
+      "reciprocal_rank": 1.0,
+      "faithfulness": 0.18888888888888886,
+      "answer": "Pembrolizumab is used as a first-line treatment for advanced or metastatic non-small cell lung cancer (NSCLC) with low PD-L1 expression."
+    },
+    {
+      "question": "What is the role of antiangiogenic therapy in lung cancer treatment?",
+      "precision_at_k": 0.2,
+      "reciprocal_rank": 0.5,
+      "faithfulness": 0.3448275862068965,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses the potential benefits of anti-angiogenic therapy, particularly when combined with other treatments like mTOR inhibitors, for treating LKB1 mutant lung cancer and suggesting that it can be safely administered as subsequent treatment after recovery from severe immunotherapies in lung squamous cell carcinoma. However, it does not provide information on the general role of anti-angiogenic therapy in lung cancer treatment or its potential benefits compared to other treatments."
+    },
+    {
+      "question": "How does smoking status affect treatment response in lung cancer?",
+      "precision_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "faithfulness": 0.21929824561403508,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses the relationship between pathological response and patient-reported outcomes (PROs) in patients with non-small cell lung cancer (NSCLC), without mentioning smoking status as a factor. To provide an accurate answer, more information about the impact of smoking on treatment response in NSCLC would be needed."
+    },
+    {
+      "question": "What is the impact of brain metastases on treatment decisions in NSCLC?",
+      "precision_at_k": 0.2,
+      "reciprocal_rank": 0.3333333333333333,
+      "faithfulness": 0.12669683257918554,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses the use of anlotinib as a treatment measure for patients with NSCLC brain metastases, and does not address potential impacts of brain metastases on treatment decisions. Further research or additional context would be necessary to provide a comprehensive answer."
+    },
+    {
+      "question": "How are ROS1 fusions detected and treated in non-small cell lung cancer?",
+      "precision_at_k": 0.4,
+      "reciprocal_rank": 1.0,
+      "faithfulness": 0.28326180257510736,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses the association of PD-L1 expression with clinical outcomes in ROS1-rearranged advanced non-small cell lung cancer, the detection of EGFR, BRAF, and MET mutations, and the analysis of anaplastic lymphoma kinase (ALK) rearrangements in NSCLC, but does not mention ROS1 fusions or their treatment."
+    },
+    {
+      "question": "What is the clinical significance of KRAS G12C mutation in lung cancer?",
+      "precision_at_k": 0.8,
+      "reciprocal_rank": 1.0,
+      "faithfulness": 0.1724137931034483,
+      "answer": "I don't have enough information to answer this question. The provided context only discusses the KRAS G12C mutation in non-small cell lung cancer (NSCLC) and its implications, but does not provide specific details on its clinical significance. Further research or additional context would be necessary to determine the impact of the KRAS G12C mutation on patient outcomes and treatment decisions."
+    }
+  ]
+}
