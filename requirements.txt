@@ -1,0 +1,26 @@
+# Core ML / embeddings
+sentence-transformers>=2.7.0
+torch>=2.2.0
+
+# Vector store
+faiss-cpu>=1.8.0
+
+# BM25 for hybrid retrieval
+rank-bm25>=0.2.2
+
+# Data / utils
+numpy>=1.26.0
+pandas>=2.2.0
+tqdm>=4.66.0
+requests>=2.31.0
+
+# Evaluation
+nltk>=3.8.1
+
+# Optional: notebook support
+ipykernel>=6.29.0
+jupyter>=1.0.0
+
+# NOTE: Python 3.14 is very new — if faiss-cpu has no wheel for it,
+# create a venv with Python 3.11 or 3.12:
+#   python3.11 -m venv venv && source venv/bin/activate && pip install -r requirements.txt
